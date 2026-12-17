@@ -1,0 +1,25 @@
+{
+  "name": "szkoelnie-ai",
+  "version": "1.0.0",
+  "description": "Projekt będzie używany do testów.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dbieron/szkoelnie-AI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dbieron/szkoelnie-AI/issues"
+  },
+  "homepage": "https://github.com/dbieron/szkoelnie-AI#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
